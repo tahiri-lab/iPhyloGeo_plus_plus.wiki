@@ -1,4 +1,4 @@
-# Welcome to the 🌳 aPhyloGeo_plus_plus wiki!
+# Welcome to the 🌳 aPhyloGeo++ wiki!
 
 aPhyloGeo++ is a bioinformatics pipeline dedicated to the analysis of phylogeography. aPhyloGeo++ is an open-source multi-platform application
 designed by the team of Professor [Nadia Tahiri](https://tahirinadia.github.io/) (University of Sherbrooke, Quebec, Canada). It is implemented
