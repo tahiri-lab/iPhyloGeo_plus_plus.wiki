@@ -1,6 +1,8 @@
-# Welcome to the 🌳 aPhyloGeo++ wiki!
+# A new way to render phylogenetic data
 
-aPhyloGeo++ is a bioinformatics pipeline dedicated to the analysis of phylogeography. aPhyloGeo++ is an open-source multi-platform application
+🌳 Welcome to the iPhyloGeo++ wiki! 🌳 
+
+iPhyloGeo++ is a bioinformatics pipeline dedicated to the analysis of phylogeography. iPhyloGeo++ is an open-source multi-platform application
 designed by the team of Professor [Nadia Tahiri](https://tahirinadia.github.io/) (University of Sherbrooke, Quebec, Canada). It is implemented
 in Python. This tool can be used to obtain trees from climatic data of the regions where the samples have been collected. Those climatic trees
 are then used for topological and evolutionary comparison against phylogenetic trees from multiple sequence alignments (MSAs) using the [Least
@@ -28,5 +30,5 @@ three Dataset full description: Analysis of genetic and climatic data of SARS-Co
 
 [Koshkarov, A., Li, W., Luu, M. L., & Tahiri, N. (2022). Phylogeography: Analysis of genetic and climatic data of SARS-CoV-2.](https://conference.scipy.org/proceedings/scipy2022/nadia_tahiri.html)
 
-## email Contact 📧 
+## Contact 📧 
 Please email us at : [Nadia.Tahiri@USherbrooke.ca](mailto:Nadia.Tahiri@USherbrooke.ca) for any question or feedback.
