@@ -5,13 +5,13 @@ iPhyloGeo++ is a bioinformatics pipeline dedicated to the analysis of phylogeogr
 iPhyloGeo++ offers the following features:
 
 - Select a sequence Fasta file and climatic file in an accepted format (CSV) 
-- Runs a global sequence alignment from the Fasta file.
-- Shows climatic data with location
-- Calculates the evolutionary distance depending on the topology with the climate provided using LS metric.
-- Displays the MSAs that yield trees with a significant LS, it can be saved as CSV.
+- Run a global sequence alignment from the Fasta file
+- Illustrate climatic data with location
+- Compare and compute the evolutionary distances between genetic trees and climatic trees (e.g. Robinson-Foulds distance and Least Square distance)
+- Create and save consensus MSA
 
 ## References
-
+[in progress](in progress)
 
 ## Contact 📧 
 Please email us at: [Nadia.Tahiri@USherbrooke.ca](mailto:Nadia.Tahiri@USherbrooke.ca) for any question or feedback.
