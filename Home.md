@@ -10,8 +10,8 @@ iPhyloGeo++ offers the following features:
 - Compare and compute the evolutionary distances between genetic trees and climatic trees (e.g. RF distance and LS metric)
 - Create and save consensus MSA
 
-## References
+# ✔️ References
 [in progress](in progress)
 
-## Contact 📧 
+# 📧 Contact 
 Please email us at: [Nadia.Tahiri@USherbrooke.ca](mailto:Nadia.Tahiri@USherbrooke.ca) for any question or feedback.
