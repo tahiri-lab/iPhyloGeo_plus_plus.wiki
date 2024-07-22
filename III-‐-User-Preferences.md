@@ -23,3 +23,12 @@ Visualization parameters :
 # Results Settings
 
 Once both process are done loading a file, you will be able to generate results based on both genetic and climatic data manipulations. The `Settings` button permits to choose how to display the results and which method the algorithm will use to generate the results tab.
+
+Calculus method : 
+- Least Square : 
+- Robinson & Foulds : 
+- Euclidian distance : 
+
+Threshold selection : 
+- Bootstrap threshold : 
+- Metric threshold : 
