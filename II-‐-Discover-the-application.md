@@ -19,6 +19,8 @@ In the genetic data tab, the user can load a sequence file (only Fasta files are
   - The sequence alignment process might be CPU demanding so a good PC configuration can be necessary, with an Mac M1 chip, the whole process can take 2 to 3 minutes.
   - When the process is done the sequence aligned will be displayed on the main window
 
+Here is an example about how to use the genetic data section:
+![image](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/blob/main/img/other/climatic.gif)
 
 ## Climatic Data
 
@@ -29,6 +31,8 @@ After selecting the required file for the climatic data section, a tab and a map
 1. Select your climatic file in an accepted format (csv) through the **File browser** button.
 2. Once the file is loaded, the tab and the map will appear in the main window.
 
+Here is an example about how to use the climatic data section:
+![image](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/blob/main/img/other/climatic.gif)
 
 ## Display results
 With both genetic and climatic data we can now move forward to the last section, the **Results** tab.
