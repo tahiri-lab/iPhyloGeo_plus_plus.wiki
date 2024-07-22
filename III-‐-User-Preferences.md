@@ -1,7 +1,24 @@
 # Tree Settings
 
-By loading a file either in the genetic or climatic process, you'll be able to generate a tree. By clicking on the `Tree` button, you will be able to select some parameters 
+By loading a file either in the climatic process, you'll be able to generate a tree. By clicking on the `Tree` button, you will be able to select some parameters which will change the rendering of the tree.
 
+Esthetic parameters : 
+- Label color : change the color of the label displaying the species name
+- Edge color : change the color of the edge of the connexions
+- Reticulation color : change the color of the knots between the species
+
+Layout parameters : 
+- Hierarchical Vertical / Horizontal : keep the classic tree layout but it can be shown horizontally or vertically
+- Axial layout : 
+- Radial layout : 
+
+Visualization parameters : 
+- Network view : visualize the connexions as a network or a spider web 
+- Tree view : classic phylogenetic tree visualization
+- Proportional edges length : modify the lengths to be proportionally accurate
+- Show branches length : display the length of the branches
+- Label internal vertices : 
+- Use leaf names : use and display the names used in the previously uploaded file
 
 # Results Settings
 
