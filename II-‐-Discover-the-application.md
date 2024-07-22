@@ -36,6 +36,12 @@ In this window you will first see a description of the steps to follow to create
 
 This button redirect you into a window where you can visualize the result of the genetic and climatic data compiled with the sequence alignment. The result is a chart with data providing from climatic and genetic data.
 
+### Help button:
+
+![image](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/blob/main/img/readme-pic/Help-Button.png)
+
+The Help button display a guide about how to use the app and what you need to do to launch the climatic, genetic and results pages.
+
 ## Genetic Data
 
 In the genetic data tab, the user can load a sequence file (only Fasta files are accepted) and align the sequences before generating a phylogenetic tree. 
