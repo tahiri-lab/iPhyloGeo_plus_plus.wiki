@@ -9,7 +9,7 @@ You will then have the choice between three buttons and the 'Dark Mode' button.
 
 ### Genetic data button: 
 
-![image](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/tree/main/img/readme-pic/Genetic-Button.png)
+![image](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/blob/main/img/readme-pic/Genetic-Button.png)
 
 On click, this button will allow you to jump on the Genetic window. In this window you will see a description of the steps to follow to create a Genetic Tree from a .fasta file. There is 5 differents pages that are available:
 
@@ -21,7 +21,7 @@ On click, this button will allow you to jump on the Genetic window. In this wind
 
 ### Climatic data button: 
 
-![image](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/tree/main/img/readme-pic/Climatic-Button.png)
+![image](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/blob/main/img/readme-pic/Climatic-Button.png)
 
 In this window you will first see a description of the steps to follow to create a Climatic Tree from a .csv file that you upload. There is 4 differents pages that are available:
 
@@ -32,7 +32,7 @@ In this window you will first see a description of the steps to follow to create
 
 ### Result button: 
 
-![image](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/tree/main/img/readme-pic/Result-Button.png)
+![image](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/blob/main/img/readme-pic/Result-Button.png)
 
 This button redirect you into a window where you can visualize the result of the genetic and climatic data compiled with the sequence alignment. The result is a chart with data providing from climatic and genetic data.
 
