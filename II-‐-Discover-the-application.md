@@ -19,9 +19,9 @@ In the genetic data tab, the user can load a sequence file (only Fasta files are
 4. You can create a graph of the species statistics by clicking on the **Statistics** button.
 5. Once you are done with the alignment, you can proceed to generate a tree and decide which parameter to create the tree about.
 
-Here is a visual guide to help you : 
+Here is a visual guide to help you: 
 
-**GIF**
+![image](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/blob/main/img/other/genetic.gif)
 
 
 ## Climatic Data
@@ -33,10 +33,13 @@ In the climatic data tab, the user can load a csv file and get a table with the 
 3. Click on the **Statistics** button to generate a graph comparing the different species, based on the parameter you want.
 4. Once the file is loaded, you can generate a tree by clicking on **Climatic Tree**
 
-Here is a visual guide to help you : 
+Here is a visual guide to help you: 
 
-**GIF**
+![image](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/blob/main/img/other/climatic.gif)
 
 ## Display results
 With both genetic and climatic data we can now move forward to the last section, the **Results** tab.
 
+Here is a visual guide for the result:
+
+![image](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/blob/main/img/other/results.gif)
