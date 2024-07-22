@@ -7,6 +7,16 @@ Once the application is installed on your computer, you can launch it and you wi
 
 You will then have the choice between three buttons and the 'Dark Mode' button.
 
+### Genetic data button: 
+![group_page_step](/img/readme-pic/Genetic-Button.png)
+
+### Climatic data button: 
+![group_page_step](/img/readme-pic/Climatic-Button.png)
+
+### Result button: 
+![group_page_step](/img/readme-pic/Result-Button.png)
+
+
 ## Genetic Data
 
 In the genetic data tab, the user can load a sequence file (only Fasta files are accepted) and align the sequences before generating a phylogenetic tree. 
