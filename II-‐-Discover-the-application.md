@@ -23,24 +23,24 @@ On click, this button will allow you to jump on the Genetic window. In this wind
 
 ![image](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/blob/main/img/readme-pic/Climatic-Button.png)
 
-In this window you will first see a description of the steps to follow to create a Climatic Tree from a .csv file that you upload. There is 4 differents pages that are available:
+In this window you will first see a description of the steps to follow to create a Climatic Tree from a .csv file that you have uploaded. There are 4 different pages that are available:
 
 * Get started !: Describe the steps to follow to create a Climatic Tree.
-* Climatic Data: When you click on the File Browser button and you upload a .csv file with climatic data, the application will automatically display the Climatic Data page. In this page you will see a tab with the .csv data in it and a maps where you can find some point displaying data locations.
-* Climatic Tree: In this page the climatic tree will be plot. In this page you can select different type of trees to plot.
-* Statistics: This page will show some chart type done with the data from the .csv file. You can change the type of chart that you want to plot and you can also change the climate condition that you want to apply.
+* Climatic Data: When you click on the File Browser button and you upload a .csv file with climatic data, the application will automatically display the Climatic Data page. In this page you will see a tab with the .csv data in it and a map where you can find some points displaying the data locations.
+* Climatic Tree: In this page the climatic tree will be plotted. In this page you can select different types of trees to plot.
+* Statistics: This page will show some chart types done with the data from the .csv file. You can change the type of chart that you want to plot and you can also change the climate conditions that you want to apply.
 
 ### Result button: 
 
 ![image](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/blob/main/img/readme-pic/Result-Button.png)
 
-This button redirect you into a window where you can visualize the result of the genetic and climatic data compiled with the sequence alignment. The result is a chart with data providing from climatic and genetic data.
+This button redirects you into a window where you can visualize the result of the genetic and climatic data compiled with the sequence alignment. The result is a chart with data provided from climatic and genetic data.
 
 ### Help button:
 
 ![image](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/blob/main/img/readme-pic/Help-Button.png)
 
-The Help button display a guide about how to use the app and what you need to do to launch the climatic, genetic and results pages.
+The Help button displays a guide about how to use the app and what you need to do to launch the climatic, genetic and results pages.
 
 ## Genetic Data
 
