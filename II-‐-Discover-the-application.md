@@ -13,11 +13,11 @@ You will then have the choice between three buttons and the 'Dark Mode' button.
 
 On click, this button will allow you to jump on the Genetic window. In this window you will see a description of the steps to follow to create a Genetic Tree from a .fasta file. There is 5 differents pages that are available:
 
-* Get started !: Describe the steps to follow to create a Genetic Tree.
-* Fasta File: This page will show you the .fasta file that you have uploaded with the File Browser button.
-* Sequence alignment: You need to click on the "Sequence alignment" button to get to this page. In this page you are able to change the alignment method and to lunch it with the Start button. After the sequence alignment is done you can create and visualise the results in the Species Stats and the Genetic Tree pages.
-* Species Stats: This page will show the alignment sequence statistic's result. You can change the type of diagrams that you want to plot and you can also change the species name following which one you are interesting in it.
-* Genetic Tree: In this page the genetic tree will be plot if the alignment sequence is done. You can select different type of trees to plot.
+* **Get started !**: Describe the steps to follow to create a Genetic Tree.
+* **Fasta File**: This page will show you the .fasta file that you have uploaded with the File Browser button.
+* **Sequence alignment**: You need to click on the "Sequence alignment" button to get to this page. In this page you are able to change the alignment method and to lunch it with the Start button. After the sequence alignment is done you can create and visualise the results in the Species Stats and the Genetic Tree pages.
+* **Species Stats**: This page will show the alignment sequence statistic's result. You can change the type of diagrams that you want to plot and you can also change the species name following which one you are interesting in it.
+* **Genetic Tree**: In this page the genetic tree will be plot if the alignment sequence is done. You can select different type of trees to plot.
 
 ### Climatic data button: 
 
@@ -25,10 +25,10 @@ On click, this button will allow you to jump on the Genetic window. In this wind
 
 In this window you will first see a description of the steps to follow to create a Climatic Tree from a .csv file that you have uploaded. There are 4 different pages that are available:
 
-* Get started !: Describe the steps to follow to create a Climatic Tree.
-* Climatic Data: When you click on the File Browser button and you upload a .csv file with climatic data, the application will automatically display the Climatic Data page. In this page you will see a tab with the .csv data in it and a map where you can find some points displaying the data locations.
-* Climatic Tree: In this page the climatic tree will be plotted. In this page you can select different types of trees to plot.
-* Statistics: This page will show some chart types done with the data from the .csv file. You can change the type of chart that you want to plot and you can also change the climate conditions that you want to apply.
+* **Get started !**: Describe the steps to follow to create a Climatic Tree.
+* **Climatic Data**: When you click on the File Browser button and you upload a .csv file with climatic data, the application will automatically display the Climatic Data page. In this page you will see a tab with the .csv data in it and a map where you can find some points displaying the data locations.
+* **Climatic Tree**: In this page the climatic tree will be plotted. In this page you can select different types of trees to plot.
+* **Statistics**: This page will show some chart types done with the data from the .csv file. You can change the type of chart that you want to plot and you can also change the climate conditions that you want to apply.
 
 ### Result button: 
 
