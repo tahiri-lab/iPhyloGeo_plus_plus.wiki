@@ -2,6 +2,8 @@
 
 By loading a file either in the climatic process, you'll be able to generate a tree. By clicking on the `Tree` button, you will be able to select some parameters which will change the rendering of the tree.
 
+![image](https://github.com/user-attachments/assets/99037bd0-480d-4817-9f78-05c81a700cab)
+
 Esthetic parameters (for the network view): 
 - Label color : change the color of the label displaying the species name.
 - Edge color : change the color of the edge of the connexions.
