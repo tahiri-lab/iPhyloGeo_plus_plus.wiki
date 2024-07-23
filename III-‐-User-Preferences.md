@@ -23,6 +23,8 @@ Visualization parameters :
 
 Once both process are done loading a file, you will be able to generate results based on both genetic and climatic data manipulations. The `Settings` button permits to choose how to display the results and which method the algorithm will use to generate the results tab.
 
+![image](https://github.com/user-attachments/assets/fb02808e-9ff9-4b2d-8d64-76f7027f6fc8)
+
 Calculus method : 
 - Least Square : this method will adapt the distance based on the similarity rate between the species.
 - Robinson & Foulds : this method will maintain an equal distance between all the branches.
