@@ -1,16 +1,12 @@
 Home
-* [Home](https://github.com/tahiri-lab/aPhyloGeo/wiki)
-* [Installation guide](https://github.com/tahiri-lab/aPhyloGeo/wiki/Installation-guide)
-* [Tutorial](https://github.com/tahiri-lab/aPhyloGeo/wiki/Tutorial)
+* [Home](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki)
 
 Installation
-* [Sequence similarity algorithms](https://github.com/tahiri-lab/aPhyloGeo/wiki/Sequence-similarity-algorithms)
-* [Metrics](https://github.com/tahiri-lab/aPhyloGeo/wiki/Metrics)
+* [Installation guide](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki/I-‐-Getting-Started)
 
 Tutorial
-* [Worflow](https://github.com/tahiri-lab/aPhyloGeo/wiki/Worflow)
-* [User preferences](https://github.com/tahiri-lab/aPhyloGeo/wiki/User-Preference)
-* [References](https://github.com/tahiri-lab/aPhyloGeo/wiki/References)
-* [Contribution Guidelines](https://github.com/tahiri-lab/aPhyloGeo/wiki/Contribution-Guidelines)
+* [Walkthrough](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki/II-‐-Discover-the-application)
+* [Video tutorial]()
 
 Settings
+* [User preferences](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki/III-‐-User-Preferences)
