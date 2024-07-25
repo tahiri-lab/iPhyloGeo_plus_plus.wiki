@@ -1,6 +1,6 @@
 # ⚒️ Installation
 
-## Linux UNIX and Mac OS versions
+## Linux UNIX, Windows and Mac OS versions
 `iPhyloGeo++` is available as a Python script.
 
 **1. Clone the repository**
