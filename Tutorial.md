@@ -34,6 +34,10 @@ python3 main.py
 
 ![image](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/blob/main/img/other/genetic.gif)
 
+Following the video you will need in this part to go to the genetic data page and upload a FASTA file. After that, you need to launch the sequence alignment with the settings and the method that you want.
+Once the alignment is done, you will see on your screen a representation of the differences between each DNA from the FASTA file.
+
+From this point you will be able to plot the species statistics and the genetic tree that will be used for the result in addition to the climatic tree.
 ## Run your first climatic analysis
 
 ![image](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/blob/main/img/other/climatic.gif)
