@@ -17,7 +17,7 @@ cd iPhyloGeo_plus_plus
 **2. Set Up a Virtual Environment**
 ```sh
 python3 -m venv iPhyloGeo++_env
-source iPhyloGeo++_env/bin/activate  # On Windows use `iPhyloGeo_env\Scripts\activate`
+source iPhyloGeo++_env/bin/activate  # On Windows use `iPhyloGeo++_env\Scripts\activate`
 ```
 
 **3. Install Dependencies**
