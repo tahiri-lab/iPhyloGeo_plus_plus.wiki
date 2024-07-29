@@ -45,6 +45,14 @@ Once the alignment is done, you will see on your screen a representation of the 
 
 From this point you will be able to plot the species statistics and the genetic tree that will be used for the result in addition to the climatic tree.
 
+The result of the genetic part is a dynamic diagrams that show the similarity between each DNA present in the FASTA file.
+In the left olumn you can find the name of each species. In the right, you can find a table showing the molecule comparison of each species DNA.
+In this table you can change the starting position and the window size.
+
+The statistic diagram is the same principle, you can see the DNA difference between each species but with a statistic method 
+where you can select DNA reference to follow.
+
+The Tree represente the ...
 
 ## Run your first climatic analysis
 
