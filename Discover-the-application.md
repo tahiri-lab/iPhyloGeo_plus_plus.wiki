@@ -74,6 +74,8 @@ Here is a visual guide to help you:
 
 ## Display results
 With both genetic and climatic data we can now move forward to the last section, the **Results** tab.
+You can change the settings of the generated results by clicking on the **Settings** button.
+The **Submit** button will generate the results as a table and the **Statistics** button will create the final tree with the associated parameter.
 
 Here is a visual guide for the result:
 
