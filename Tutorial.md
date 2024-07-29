@@ -32,6 +32,7 @@ pip install -r requirements.txt
 
 **4. Run the Application**
 ```sh
+cd scripts
 python3 main.py
 ```
 
