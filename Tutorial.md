@@ -16,8 +16,13 @@ cd iPhyloGeo_plus_plus
 
 **2. Set Up a Virtual Environment**
 ```sh
-python3 -m venv iPhyloGeo++_env
-source iPhyloGeo++_env/bin/activate  # On Windows use `iPhyloGeo++_env\Scripts\activate`
+python3 -m venv iPhyloGeo++_env   # Use only `python` instead of `python3` if it doesn't work
+
+# Linux
+source iPhyloGeo++_env/bin/activate  
+
+# Windows 
+iPhyloGeo++_env\Scripts\activate
 ```
 
 **3. Install Dependencies**
@@ -32,7 +37,7 @@ python3 main.py
 
 ## Run your first genetic analysis
 
-![image](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/blob/main/img/other/genetic.gif)
+https://github.com/user-attachments/assets/26d4b5b9-b525-4be6-a91f-43e00dfffb22
 
 Following the video you will need in this part to go to the genetic data page and upload a FASTA file. After that, you need to launch the sequence alignment with the settings and the method that you want.
 Once the alignment is done, you will see on your screen a representation of the differences between each DNA from the FASTA file.
