@@ -59,6 +59,8 @@ The phylogenetic tree represents the ...
 https://github.com/user-attachments/assets/c2db1675-1efc-4f40-b668-3c1c7987195e
 
 The uploaded file needs to be a .CSV file and can contain geographic locations data as latitude and longitude values.
+There is no download limitations for the graphs and trees representations.
+The graphs and trees downloaded are exported in .PNG as default but the extension can be changed at the user's will.
 
 ## Get your results and export them
 
