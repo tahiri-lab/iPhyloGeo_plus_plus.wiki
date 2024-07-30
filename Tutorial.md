@@ -52,7 +52,6 @@ In this table you can change the starting position and the window size.
 The statistics diagram follows the same principle. You can see the DNA difference between each species but with a statistic method 
 where you can select which DNA reference to compare the other species with.
 
-The phylogenetic tree represents the ...
 
 ## Run your first climatic analysis
 
