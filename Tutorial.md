@@ -64,4 +64,4 @@ The graphs and trees downloaded are exported in .PNG as default but the extensio
 
 ## Get your results and export them
 
-![image](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/blob/main/img/other/results.gif)
+https://github.com/user-attachments/assets/57dc1d20-08c6-46b1-a0a2-b85032685aa8
