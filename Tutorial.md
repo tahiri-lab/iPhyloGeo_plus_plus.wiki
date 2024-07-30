@@ -65,3 +65,8 @@ The graphs and trees downloaded are exported in .PNG as default but the extensio
 ## Get your results and export them
 
 https://github.com/user-attachments/assets/57dc1d20-08c6-46b1-a0a2-b85032685aa8
+
+The **Results** section is only available once a file has been uploaded in the **Climatic** session, and once a sequence alignment has been done in the **Genetic** section.
+
+The Settings are not mandatory but the user can modify them to adapt the generation to its needs. More information about the settings are provided in the User Preferences section in the Wiki.
+
