@@ -40,10 +40,9 @@ python3 main.py
 
 https://github.com/user-attachments/assets/26d4b5b9-b525-4be6-a91f-43e00dfffb22
 
-Following the video you will need in this part to go to the genetic data page and upload a FASTA file. After that, you need to launch the sequence alignment with the settings and the method that you want.
-Once the alignment is done, you will see on your screen a representation of the differences between each DNA from the FASTA file.
+The sequence alignment can be modified by changing its settings. Once the alignment is done, you will see a representation of the differences between each DNA from the FASTA file.
 
-From this point you will be able to plot the species statistics and the genetic tree that will be used for the result in addition to the climatic tree.
+From this point you will be able to plot the species statistics and the genetic tree that will be used for the results, coupled with the climatic tree.
 
 The result of the genetic part is a dynamic diagram that shows the similarities between each species in the FASTA file.
 In the left column you can find the name of each species. In the right, you can find a table showing the molecule comparison of each species' DNA.
