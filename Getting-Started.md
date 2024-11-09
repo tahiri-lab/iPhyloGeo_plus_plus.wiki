@@ -25,7 +25,7 @@ iPhyloGeo++_env\Scripts\activate
 pip install -r requirements.txt
 ```
 
-**4. Set Up Pre-commit Hooks(Optional)**
+**4. Set Up Pre-commit Hooks**
 ```sh
 pre-commit install
 ```
