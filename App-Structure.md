@@ -56,17 +56,4 @@ The following diagram provides a visual representation of the class implementati
 
 ![iPhyloGeo_plus_plus_ui_implementation_class_diagram_revised](https://github.com/user-attachments/assets/759beb94-aad4-4e59-9e22-4792d14a28be)
 
-### Element Descriptions
-
-
-The following table provides descriptions of key UML elements used in the class diagram:
-
-| Element       | Description                                                                 |  Illustration  |
-|---------------|-----------------------------------------------------------------------------|---|
-| **Class**     | Represents a blueprint for objects, defining attributes and methods.        |  ![Class Illustration](/illustrations/class.png)  |
-| **Interface** | Specifies a contract that implementing classes must fulfill.                | ![Interface Illustration](/illustrations/interface.png) |
-| **Inheritance** | Indicates that a class inherits attributes and methods from a parent class. |  ![Inheritance Illustration](/illustrations/inheritance.png)  |
-| **Association** | Represents a relationship between two classes.                             |  ![Association Illustration](/illustrations/association.png) |
-| **Dependency** | Shows that a class depends on another class for its functionality.          |  ![Dependency Illustration](/illustrations/dependency.png)  |
-
 For more detailed information on UML elements, you can refer to the [UML Core Reference](https://www.uml-diagrams.org/uml-core-reference.html).
