@@ -44,7 +44,7 @@ This is a detailed folder structure of the `iPhyloGeo_plus_plus` project:
             └── 📄help_ui.py
             └── 📄loading.ui
             └── 📄loading_ui.py
-            └── 📄main.ui                        Most Of the application is in this file   
+            └── 📄main.ui                        Most of the application is in this file   
             └── 📄main_ui.py
             └── 📄parameters.ui
             └── 📄parameters_ui.py
@@ -52,7 +52,7 @@ This is a detailed folder structure of the `iPhyloGeo_plus_plus` project:
             └── 📄wait_ui.py
         └── 📁ui                             Contains scripts to override base Qt files
              └── 📄loading_dialog.py
-        └── 📁ui_controllers
+        └── 📁ui_controllers                 Binds the action for each ui elements (buttons, combobox ...)
              └── 📄__init__.py
              └── 📄climate_page_controller.py
              └── 📄genetics_page_controller.py
