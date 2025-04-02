@@ -90,8 +90,16 @@ This is a detailed folder structure of the `iPhyloGeo_plus_plus` project:
 
 ## UML Class Diagram
 
-The following diagram provides a visual representation of the class implementation for the UI components of the `iPhyloGeo_plus_plus` application. It adheres to the UML 2.5 specification, detailing the relationships and interactions between different classes and their specific responsibilities.
+The following diagram provides a visual representation of the class implementation for the UI components of the `iPhyloGeo_plus_plus` application.
 
-![iPhyloGeo_plus_plus_ui_implementation_class_diagram_revised](https://github.com/user-attachments/assets/759beb94-aad4-4e59-9e22-4792d14a28be)
+![App_UML](https://github.com/user-attachments/assets/b40f799b-a090-407b-afdf-b1ed385a1eab)
 
-For more detailed information on UML elements, you can refer to the [UML Core Reference](https://www.uml-diagrams.org/uml-core-reference.html).
+
+Here is the Genetics section
+
+![Genetics_UML](https://github.com/user-attachments/assets/8f53bcee-0642-4717-8e42-791b70cfa377)
+
+Here is the Climactic section
+
+![Climatic_UML](https://github.com/user-attachments/assets/6d573548-6a91-4ac5-95f6-eda71bb9a308)
+
