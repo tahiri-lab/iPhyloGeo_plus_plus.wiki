@@ -84,8 +84,6 @@ This is a detailed folder structure of the `iPhyloGeo_plus_plus` project:
     └── 📄poetry.lock                    
     └── 📄myproject.toml                 List of dependencies.
     └── 📄README.md                      The main README file for the project.
-    └── 📄requirements-dev.txt           List of development dependencies.
-    └── 📄requirements.txt               List of dependencies.
 ```
 
 ## UML Class Diagram
