@@ -4,41 +4,11 @@ Here is a full dataset description: **Analysis of genetic and climatic data of S
 
 [Koshkarov, A., Li, W., Luu, M. L., & Tahiri, N. (2022). Phylogeography: Analysis of genetic and climatic data of SARS-CoV-2.](https://conference.scipy.org/proceedings/scipy2022/nadia_tahiri.html)
 
-# Step by step
-
-## Running the application
-
-**1. Clone the repository**
-```sh
-git clone https://github.com/tahiri-lab/iPhyloGeo_plus_plus.git
-cd iPhyloGeo_plus_plus
-```
-
-**2. Set Up a Virtual Environment**
-```sh
-python3 -m venv iPhyloGeo++_env   # Use only `python` instead of `python3` if it doesn't work
-
-# Linux
-source iPhyloGeo++_env/bin/activate  
-
-# Windows 
-iPhyloGeo++_env\Scripts\activate
-```
-
-**3. Install Dependencies**
-```sh
-pip install -r requirements.txt
-```
-
-**4. Run the Application**
-```sh
-cd scripts
-python3 main.py
-```
-
 ## Run your first genetic analysis
 
-https://github.com/user-attachments/assets/26d4b5b9-b525-4be6-a91f-43e00dfffb22
+
+https://github.com/user-attachments/assets/dce0d06d-257d-423c-adaf-aeecdf4cad3b
+
 
 The sequence alignment can be modified by changing its settings. Once the alignment is done, you will see a representation of the differences between each DNA from the FASTA file.
 
@@ -54,7 +24,9 @@ where you can select which DNA reference to compare the other species with.
 
 ## Run your first climatic analysis
 
-https://github.com/user-attachments/assets/c2db1675-1efc-4f40-b668-3c1c7987195e
+https://github.com/user-attachments/assets/e02e931c-b4ac-4034-bc6c-0b112b8c7368
+
+
 
 The uploaded file needs to be a .CSV file and can contain geographic locations data as latitude and longitude values.
 There is no download limitations for the graphs and trees representations.
@@ -62,7 +34,9 @@ The graphs and trees downloaded are exported in .PNG as default but the extensio
 
 ## Get your results and export them
 
-https://github.com/user-attachments/assets/57dc1d20-08c6-46b1-a0a2-b85032685aa8
+
+https://github.com/user-attachments/assets/b1373d22-aa1f-4ba2-9e7b-d4adce8c9ed3
+
 
 The **Results** section is only available once a file has been uploaded in the **Climatic** session, and once a sequence alignment has been done in the **Genetic** section.
 
