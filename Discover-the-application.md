@@ -3,7 +3,7 @@
 ## Launching the application
 Once the application is installed on your computer, you can launch it and you will arrive on the home page : 
 
-![image](https://github.com/V-Loic/Test/assets/93583836/b59ca703-8e75-4a08-a5ca-3f2192e1b9de)
+![Main](https://github.com/user-attachments/assets/95c196aa-7d31-4dde-8023-d82fc2a9a6bc)
 
 You will then have the choice between three buttons and the 'Dark Mode' button.
 
@@ -56,8 +56,7 @@ In the genetic data tab, the user can load a sequence file (only Fasta files are
 
 Here is a visual guide to help you: 
 
-![image](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/blob/main/img/other/genetic.gif)
-
+![Genetics](https://github.com/user-attachments/assets/72c9fc5c-1578-45c3-9742-743e445248d7)
 
 ## Climatic Data
 
@@ -70,7 +69,8 @@ In the climatic data tab, the user can load a csv file and get a table with the 
 
 Here is a visual guide to help you: 
 
-![image](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/blob/main/img/other/climatic.gif)
+![Climat](https://github.com/user-attachments/assets/e8799c5e-345d-4795-a489-222b441f6329)
+
 
 ## Display results
 With both genetic and climatic data we can now move forward to the last section, the **Results** tab.
@@ -79,4 +79,5 @@ The **Submit** button will generate the results as a table and the **Statistics*
 
 Here is a visual guide for the result:
 
-![image](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/blob/main/img/other/results.gif)
+![Result](https://github.com/user-attachments/assets/9c06fb7e-650b-42db-bcb7-e80d7c9ac102)
+
