@@ -1,15 +1,14 @@
 Home
 * [Home](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki)
 
+For users
+* [Discover the application](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki/5.-Discover-the-application)
+* Installation guides: [Windows](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki/3.-Installation) [macOS](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki/3.1-Installation-(MAC)) [Linux](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki/3.-Installation)
+* [Genetic and climatic analysis tutorial](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki/6.-Tutorial)
+* [Troubleshooting](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki/4.-Troubleshooting)
 
-Installation
-* [Installation guide](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki/Getting-Started)
+For contributors
+* [App Structure](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki/2.-App-Structure)
+* [Interface](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki/7.-Edit-Interface)
 
-Tutorial
-* [Walkthrough](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki/Discover-the-application)
-* [Video tutorial](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki/Tutorial)
-* [App structure](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki/App-Structure)
-* [Edit Interface](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki/Edit-Interface)
 
-Settings
-* [User preferences](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki/User-Preferences)
