@@ -10,6 +10,6 @@ For users
 For contributors
 * [App Structure](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki/2.-App-Structure)
 * [Editing the Interface](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki/7.-Edit-Interface)
-* [Generating the Windows app and installer](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki/8.-Generate-the-Windows-app-and-installer)
+* [Generating the Windows app and installer](https://github.com/tahiri-lab/iPhyloGeo_plus_plus/wiki/8.-Generate-and-release-the-Windows-app-and-installer)
 
 
